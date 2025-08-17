@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Resume</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .resume {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      max-width: 1000px;
+      margin: 2rem;
+      background: #161b22;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+      overflow: hidden;
+    }
+
+    .left {
+      background: #0d1117;
+      padding: 2rem;
+      border-right: 1px solid #30363d;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 1rem;
+      border: 3px solid #58a6ff;
+    }
+
+    .left h2 {
+      color: #58a6ff;
+      text-align: center;
+      margin: 0.5rem 0;
+    }
+
+    .left p {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #8b949e;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      margin: 1.5rem 0 0.5rem;
+      color: #79c0ff;
+      border-bottom: 1px solid #30363d;
+      padding-bottom: 0.3rem;
+    }
+
+    .contact p, .skills li {
+      margin: 0.3rem 0;
+      font-size: 0.9rem;
+    }
+
+    .skills ul {
+      padding-left: 1.2rem;
+    }
+
+    .right {
+      padding: 2rem;
+    }
+
+    .right h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #58a6ff;
+    }
+
+    .right h3 {
+      margin: 0.2rem 0 1rem;
+      font-weight: normal;
+      font-size: 1rem;
+      color: #8b949e;
+    }
+
+    .right-section {
+      margin-bottom: 1.5rem;
+    }
+
+    .right-section h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+      color: #79c0ff;
+      border-left: 3px solid #58a6ff;
+      padding-left: 10px;
+    }
+
+    .right-section p, .right-section li {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    ul {
+      margin: 0.5rem 0;
+      padding-left: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <div class="left">
+      <img src="Prof.jpeg" alt="Profile Picture" class="profile-pic">
+      <h2>Eric Avner Joshua A</h2>
+      <p>Student</p>
+
+      <div class="contact">
+        <div class="section-title">Contact</div>
+        <p>📞 (+91) 73388 48577</p>
+        <p>✉️ ericavneranand@gmail.com</p>
+      </div>
+
+      <div class="profile">
+        <div class="section-title">Profile</div>
+        <p>Driven computer science student passionate about crafting innovative software solutions and tackling complex challenges with creativity. Eager to contribute and grow in dynamic tech environments.</p>
+      </div>
+
+      <div class="skills">
+        <div class="section-title">Skills</div>
+        <ul>
+          <li>Languages: HTML, CSS, JS</li>
+          <li>Frameworks & Libraries: React, Tailwind CSS</li>
+          <li>Tool/Others: GitHub, XAMPP, Google API integration</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="right">
+      <h1>Eric Avner Joshua A</h1>
+      <h3>Student</h3>
+
+      <div class="right-section">
+        <h2>Education</h2>
+        <p><strong>B.Tech in Artificial Intelligence and Data Science</strong></p>
+        <p>Loyola ICAM College of Engineering and Technology, 2025 – 2029</p>
+        <p>Courses: Artificial Intelligence, Data Science, Data Structures & Algorithms</p>
+        <p><strong>High School – Grade 12</strong>, St.Michael's Academy, 2023 – 2024 | Percentage: 96%</p>
+        <p><strong>Middle School – Grade 10</strong>, St.Patrick's Academy, 2021 – 2022 | Percentage: 94.6%</p>
+      </div>
+
+      <div class="right-section">
+        <h2>Experience</h2>
+        <p><strong>N/A</strong></p>
+        <ul>
+          <li>Worked on frontend development with React snd Tailwind CSS.</li>
+          <li>Integrated Google API to enable multilingual Buyer/Seller interaction interface.</li>
+        </ul>
+      </div>
+
+      <div class="right-section">
+        <h2>Projects</h2>
+        <p><strong>E-commerce website</strong> – Developed an accessable, user-friendly e-commerce website for artisans.</p>
+        <p><strong>Portfolio Website</strong> – Designed a personal website with a responsive layout.</p>
+      </div>
+
+      <div class="right-section">
+        <h2>Career Objective</h2>
+        <p>To leverage my technical skills and creativity to contribute to innovative projects in software development and data science, while continuing to learn and grow in a dynamic work environment.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
