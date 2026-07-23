@@ -1,177 +1,213 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Resume</title>
-  <style>
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: #0d1117;
-      color: #e6edf3;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      justify-content: center;
-    }
-
-    .resume {
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      max-width: 1000px;
-      margin: 2rem;
-      background: #161b22;
-      border-radius: 12px;
-      box-shadow: 0 0 20px rgba(0,0,0,0.5);
-      overflow: hidden;
-    }
-
-    .left {
-      background: #0d1117;
-      padding: 2rem;
-      border-right: 1px solid #30363d;
-    }
-
-    .profile-pic {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      object-fit: cover;
-      display: block;
-      margin: 0 auto 1rem;
-      border: 3px solid #58a6ff;
-    }
-
-    .left h2 {
-      color: #58a6ff;
-      text-align: center;
-      margin: 0.5rem 0;
-    }
-
-    .left p {
-      text-align: center;
-      font-size: 0.9rem;
-      color: #8b949e;
-    }
-
-    .section-title {
-      font-size: 1.1rem;
-      margin: 1.5rem 0 0.5rem;
-      color: #79c0ff;
-      border-bottom: 1px solid #30363d;
-      padding-bottom: 0.3rem;
-    }
-
-    .contact p, .skills li {
-      margin: 0.3rem 0;
-      font-size: 0.9rem;
-    }
-
-    .skills ul {
-      padding-left: 1.2rem;
-    }
-
-    .right {
-      padding: 2rem;
-    }
-
-    .right h1 {
-      margin: 0;
-      font-size: 2rem;
-      color: #58a6ff;
-    }
-
-    .right h3 {
-      margin: 0.2rem 0 1rem;
-      font-weight: normal;
-      font-size: 1rem;
-      color: #8b949e;
-    }
-
-    .right-section {
-      margin-bottom: 1.5rem;
-    }
-
-    .right-section h2 {
-      font-size: 1.3rem;
-      margin-bottom: 0.5rem;
-      color: #79c0ff;
-      border-left: 3px solid #58a6ff;
-      padding-left: 10px;
-    }
-
-    .right-section p, .right-section li {
-      font-size: 0.95rem;
-      line-height: 1.5;
-    }
-
-    ul {
-      margin: 0.5rem 0;
-      padding-left: 1.2rem;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eric Avner Joshua A | Resume</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.45;
+  }
+  .resume {
+    max-width: 1050px;
+    margin: 28px auto;
+    display: grid;
+    grid-template-columns: 31% 69%;
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 16px 45px rgba(0,0,0,.35);
+  }
+  aside {
+    background: #0d1117;
+    padding: 30px 26px;
+    border-right: 1px solid #30363d;
+  }
+  main { padding: 32px 34px; }
+  h1 { margin: 0; font-size: 2.15rem; color: #58a6ff; letter-spacing: -.5px; }
+  .headline { color: #8b949e; margin: 5px 0 20px; font-size: 1rem; }
+  h2 {
+    color: #79c0ff;
+    font-size: 1.15rem;
+    margin: 22px 0 9px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #30363d;
+  }
+  main h2 {
+    border-bottom: none;
+    border-left: 3px solid #58a6ff;
+    padding: 0 0 0 10px;
+  }
+  h3 { margin: 12px 0 3px; font-size: 1rem; color: #e6edf3; }
+  p { margin: 4px 0 9px; }
+  ul { margin: 6px 0 10px; padding-left: 19px; }
+  li { margin: 4px 0; }
+  .muted { color: #8b949e; }
+  .small { font-size: .89rem; }
+  .contact p { overflow-wrap: anywhere; }
+  .skill-group { margin-bottom: 10px; }
+  .skill-group strong { color: #c9d1d9; display: block; margin-bottom: 2px; }
+  .tagline { color: #c9d1d9; font-size: .93rem; }
+  .item { margin-bottom: 15px; }
+  .meta { color: #8b949e; font-size: .87rem; }
+  .project-title { color: #e6edf3; font-weight: 650; }
+  .accent { color: #58a6ff; }
+  @media (max-width: 760px) {
+    .resume { grid-template-columns: 1fr; margin: 0; border-radius: 0; }
+    aside { border-right: none; border-bottom: 1px solid #30363d; }
+  }
+  @media print {
+    body { background: white; }
+    .resume { margin: 0; max-width: none; box-shadow: none; border: none; }
+  }
+</style>
 </head>
 <body>
-  <div class="resume">
-    <div class="left">
-      <img src="Prof.jpeg" alt="Profile Picture" class="profile-pic">
-      <h2>Eric Avner Joshua A</h2>
-      <p>Student</p>
+<div class="resume">
+  <aside>
+    <h2 style="margin-top:0">Contact</h2>
+    <div class="contact small">
+      <p>Chennai, Tamil Nadu, India</p>
+      <p>(+91) 73388 48577</p>
+      <p>ericavneranand@gmail.com</p>
+    </div>
 
-      <div class="contact">
-        <div class="section-title">Contact</div>
-        <p>📞 (+91) 73388 48577</p>
-        <p>✉️ ericavneranand@gmail.com</p>
+    <h2>Profile</h2>
+    <p class="tagline">
+      AI & Data Science undergraduate focused on systems engineering, distributed AI,
+      backend infrastructure and low-level computing. Builds across the stack, from
+      transformer inference pipelines and cloud services to bootloaders and embedded systems.
+    </p>
+
+    <h2>Technical Skills</h2>
+    <div class="small">
+      <div class="skill-group">
+        <strong>Languages</strong>
+        Python, C, C++, Java, JavaScript/TypeScript, SQL, HTML/CSS, Assembly
       </div>
-
-      <div class="profile">
-        <div class="section-title">Profile</div>
-        <p>Driven computer science student passionate about crafting innovative software solutions and tackling complex challenges with creativity. Eager to contribute and grow in dynamic tech environments.</p>
+      <div class="skill-group">
+        <strong>Backend & Data</strong>
+        Node.js, Express, FastAPI, PostgreSQL, Supabase, MongoDB, Redis, REST, WebSockets
       </div>
-
-      <div class="skills">
-        <div class="section-title">Skills</div>
-        <ul>
-          <li>Languages: HTML, CSS, JS</li>
-          <li>Frameworks & Libraries: React, Tailwind CSS</li>
-          <li>Tool/Others: GitHub, XAMPP, Google API integration</li>
-        </ul>
+      <div class="skill-group">
+        <strong>Frontend</strong>
+        React, Next.js, Tailwind CSS
+      </div>
+      <div class="skill-group">
+        <strong>AI / ML</strong>
+        PyTorch, Hugging Face Transformers, OpenCV, MediaPipe, model inference pipelines
+      </div>
+      <div class="skill-group">
+        <strong>Infrastructure</strong>
+        Linux, Docker, Kubernetes, AWS, CI/CD, Git, distributed systems, networking
+      </div>
+      <div class="skill-group">
+        <strong>Systems</strong>
+        x86 assembly, bootloaders, GDT/A20/long mode, Windows syscalls, embedded/ESP32
       </div>
     </div>
 
-    <div class="right">
-      <h1>Eric Avner Joshua A</h1>
-      <h3>Student</h3>
+    <h2>Highlights</h2>
+    <ul class="small">
+      <li>9.5+ CGPA</li>
+      <li>Hackathon finalist / winner experience, including a U.S. Consulate event</li>
+      <li>₹50K+ earned through hackathons</li>
+      <li>Hands-on work spanning AI, systems, web, cloud and embedded computing</li>
+    </ul>
+  </aside>
 
-      <div class="right-section">
-        <h2>Education</h2>
-        <p><strong>B.Tech in Artificial Intelligence and Data Science</strong></p>
-        <p>Loyola ICAM College of Engineering and Technology, 2025 – 2029</p>
-        <p>Courses: Artificial Intelligence, Data Science, Data Structures & Algorithms</p>
-        <p><strong>High School – Grade 12</strong>, St.Michael's Academy, 2023 – 2024 | Percentage: 96%</p>
-        <p><strong>Middle School – Grade 10</strong>, St.Patrick's Academy, 2021 – 2022 | Percentage: 94.6%</p>
+  <main>
+    <h1>Eric Avner Joshua A</h1>
+    <div class="headline">AI & Data Science Undergraduate · Systems / AI Engineer</div>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <h3>B.Tech, Artificial Intelligence & Data Science</h3>
+        <div class="meta">Loyola-ICAM College of Engineering and Technology · 2025–2029</div>
+        <p class="small">CGPA: <strong>9.5+</strong> · Coursework includes Data Structures & Algorithms, AI, Data Science and computer systems.</p>
       </div>
+      <div class="item">
+        <h3>BS in Data Science and Applications</h3>
+        <div class="meta">Indian Institute of Technology Madras · Concurrent degree program</div>
+      </div>
+      <div class="item small">
+        <strong>Grade 12:</strong> St. Michael's Academy · 96% &nbsp; | &nbsp;
+        <strong>Grade 10:</strong> St. Patrick's Academy · 94.6%
+      </div>
+    </section>
 
-      <div class="right-section">
-        <h2>Experience</h2>
-        <p><strong>N/A</strong></p>
-        <ul>
-          <li>Worked on frontend development with React snd Tailwind CSS.</li>
-          <li>Integrated Google API to enable multilingual Buyer/Seller interaction interface.</li>
+    <section>
+      <h2>Selected Projects</h2>
+
+      <div class="item">
+        <div class="project-title">EdgeCluster AI — Distributed LLM Inference Pipeline</div>
+        <div class="meta">Python · PyTorch · Hugging Face · Docker · Networking</div>
+        <ul class="small">
+          <li>Built a LAN-based pipeline that partitions transformer layers across multiple laptops for distributed inference.</li>
+          <li>Designed controller/node orchestration and tensor transport between containerized compute nodes.</li>
+          <li>Prototyped with models including TinyLlama and explored practical edge-compute deployment constraints.</li>
         </ul>
       </div>
 
-      <div class="right-section">
-        <h2>Projects</h2>
-        <p><strong>E-commerce website</strong> – Developed an accessable, user-friendly e-commerce website for artisans.</p>
-        <p><strong>Portfolio Website</strong> – Designed a personal website with a responsive layout.</p>
+      <div class="item">
+        <div class="project-title">EricOS — x86-64 Hobby Operating System</div>
+        <div class="meta">C · x86 Assembly · QEMU · Low-level systems</div>
+        <ul class="small">
+          <li>Developed a multi-stage boot process with MBR/VBR loading, A20 enablement, GDT setup and transition toward 64-bit long mode.</li>
+          <li>Designed the project around a small configurable kernel and hands-on exploration of operating-system internals.</li>
+        </ul>
       </div>
 
-      <div class="right-section">
-        <h2>Career Objective</h2>
-        <p>To leverage my technical skills and creativity to contribute to innovative projects in software development and data science, while continuing to learn and grow in a dynamic work environment.</p>
+      <div class="item">
+        <div class="project-title">AR Virtual Try-On Kiosk</div>
+        <div class="meta">Lens Studio · AR · Retail technology · Hackathon</div>
+        <ul class="small">
+          <li>Built a GUI-driven workflow for mapping clothing inventory to Snapchat/Lens Studio virtual try-on experiences.</li>
+          <li>Presented the project at a U.S. Consulate hackathon event and advanced to the finals.</li>
+        </ul>
       </div>
-    </div>
-  </div>
+
+      <div class="item">
+        <div class="project-title">Distributed DeFi Guardian / Transaction Risk Layer</div>
+        <div class="meta">Blockchain · Time-series analysis · Risk APIs · MEV mitigation</div>
+        <ul class="small">
+          <li>Designed a customizable on-chain transaction risk architecture capable of consuming network time-series data and third-party or custom risk models.</li>
+          <li>Explored transaction protection use cases including anomalous activity detection and reducing exposure to sandwich/MEV attacks.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="project-title">Hearing Threshold Data Platform</div>
+        <div class="meta">Web Audio API · Express · Supabase · Statistics</div>
+        <ul class="small">
+          <li>Built a browser-based hearing threshold test using adaptive search across multiple frequencies.</li>
+          <li>Created an Express/Supabase backend for test results and device metadata, with statistical analysis of collected measurements.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="project-title">Windows Syscall Number Registry</div>
+        <div class="meta">Windows internals · ntdll.dll · Systems research</div>
+        <p class="small">Developed tooling concepts for extracting and versioning Windows syscall numbers across OS builds to enable build-to-build comparison.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Additional Work</h2>
+      <p class="small">
+        Pose/posture detection with MediaPipe and OpenCV · ESP32 and embedded prototypes ·
+        MNIST tooling in C · full-stack applications with React/Next.js and Supabase ·
+        deployment on Vercel/Railway · automated testing and CI/CD experimentation.
+      </p>
+    </section>
+  </main>
+</div>
 </body>
 </html>
